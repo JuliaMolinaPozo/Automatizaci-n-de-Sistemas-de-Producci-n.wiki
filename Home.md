@@ -1,0 +1,1 @@
+Bienbenido a la asignatura de Automatización de Sistemas de Producción, en este repositorio encontrará la información adicional con respecto a las prácticas de Juan Ariel Godoy Báez y Julia Molina Pozo.
