@@ -1,5 +1,8 @@
 Simulación del Diseño Final, con 4 Torillos funcionando.
 
 
-https://github.com/user-attachments/assets/0fbfd6f2-9b10-49e3-b90c-8eb3e62228f4
+
+
+
+https://github.com/user-attachments/assets/7b1a5fb2-c6fb-4550-ac5b-f7eb20f9fd42
 
